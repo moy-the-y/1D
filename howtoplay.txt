@@ -1,0 +1,7 @@
+---How to Play---
+
+>> Move: ← →
+>> Shoot: Space
+
+>> Select Upgrade: ↑ ↓
+>> Confirm Upgrade: Enter
